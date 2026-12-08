@@ -35,6 +35,7 @@ Abrí el design system navegable, con switch entre sub-marcas, copia de HEX al c
 | **[`tokens.css`](./tokens.css)** | Variables CSS listas para pegar. Aplicás `data-brand="portfolio"` o `"talento"` en `<html>` y todo se resuelve. |
 | **[`tailwind.config.js`](./tailwind.config.js)** | Tema Tailwind extendido. Para proyectos React/Vite/Next con Tailwind. |
 | **[`prompts-para-ia.md`](./prompts-para-ia.md)** | Prompts pre-armados para v0, Lovable, Bolt, Cursor, Claude. El sistema viaja con vos. |
+| **[`assets/logo/talento-impulsa/`](./assets/logo/talento-impulsa/)** | Ícono del logo de Talento Impulsa en sus dos versiones: para fondo oscuro y para fondo claro. |
 
 ---
 
@@ -51,6 +52,19 @@ Abrí el design system navegable, con switch entre sub-marcas, copia de HEX al c
 - **Fondo:** `#EFE9DB` crema institucional
 - **Tipografía:** Outfit (display+body) + Cormorant Garamond italic (decorativa)
 - **Personalidad:** institucional, autoritativa, tono de tesis
+
+#### Logo Talento Impulsa
+
+Ícono (piezas de rompecabezas + engranaje) + texto «Talento *Impulsa*», con «Impulsa» en Cormorant Garamond italic dorado y «CONSULTING» debajo en mayúsculas espaciadas.
+
+| Archivo | Fondo | Colores |
+|---|---|---|
+| [`logo-icon.png`](./assets/logo/talento-impulsa/logo-icon.png) | Oscuro | Original: dorado y beige claro, trazo fino |
+| [`logo-icon-oscuro.png`](./assets/logo/talento-impulsa/logo-icon-oscuro.png) | Claro (blanco, crema, manteca) | Piezas `#6B5222` · engranaje `#9A7B3D`, trazo un poco más grueso (dic 2026) |
+
+- La forma del ícono es la misma en las dos versiones; solo cambian color y grosor.
+- Sobre fondo claro usar siempre `logo-icon-oscuro.png`: el original se pierde sobre blanco.
+- Ancho mínimo recomendado en pantalla: 40 px.
 
 ---
 
@@ -122,6 +136,9 @@ design-system-msv-2026/
 ├── tokens.css              # Variables CSS
 ├── tailwind.config.js      # Tema Tailwind
 ├── prompts-para-ia.md      # Prompts para IAs
+├── assets/logo/talento-impulsa/
+│   ├── logo-icon.png        # Ícono para fondo oscuro (original)
+│   └── logo-icon-oscuro.png # Ícono para fondo claro
 ├── README.md               # Este archivo
 └── LICENSE                 # MIT
 ```
